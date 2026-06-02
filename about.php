@@ -1,7 +1,3 @@
-<?php
-// about.php
-?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,15 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me - Sayak Nayek</title>
 
-    <!-- CSS -->
     <link rel="stylesheet" href="about.css">
 
-    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-
 </head>
 
 <body>
@@ -37,11 +29,11 @@
         </div>
 
         <ul>
-            <li><a href="index.php">Home</a></li>
-            <li><a href="about.php" class="active">About</a></li>
-            <li><a href="#">Skills</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
 
     </nav>
@@ -72,12 +64,12 @@
                 <h2>School Education</h2>
 
                 <p>
-                    Completed Senior Secondary education from
+                    Completed Secondary Education from
                     <strong>Tamluk Hamilton High School</strong>.
                 </p>
 
                 <p>
-                    Completed Higher Secondary from
+                    Completed Higher Secondary Education from
                     <strong>Tamluk High School</strong>.
                 </p>
             </div>
@@ -88,13 +80,13 @@
                 <h2>College</h2>
 
                 <p>
-                    Pursuing graduation from
+                    Pursuing B.Tech from
                     <strong>JIS University</strong>.
                 </p>
 
                 <p>
                     Passionate about Web Development,
-                    AI & IoT Projects &  Application.
+                    Artificial Intelligence and IoT Applications.
                 </p>
             </div>
 
@@ -104,7 +96,7 @@
                 <h2>Hobbies</h2>
 
                 <ul>
-                    <li>🎧 Listening Podcast</li>
+                    <li>🎧 Listening to Podcasts</li>
                     <li>🍳 Cooking</li>
                     <li>💻 Coding</li>
                     <li>🎮 Gaming</li>
@@ -113,7 +105,7 @@
             </div>
 
             <!-- Skills -->
-            <div class="about-box">
+            <div class="about-box" id="skills">
                 <i class="fas fa-code"></i>
                 <h2>Skills</h2>
 
@@ -136,13 +128,15 @@
                     <span>JavaScript</span>
                     <div class="bar"><div class="fill js"></div></div>
                 </div>
+
                 <div class="skill">
-                    <span>My Sql</span>
-                    <div class="bar"><div class="fill My Sql"></div></div>
+                    <span>MySQL</span>
+                    <div class="bar"><div class="fill mysql"></div></div>
                 </div>
+
                 <div class="skill">
                     <span>Bootstrap</span>
-                    <div class="bar"><div class="fill Bootstrap"></div></div>
+                    <div class="bar"><div class="fill bootstrap"></div></div>
                 </div>
             </div>
 
@@ -153,8 +147,8 @@
 
                 <p>
                     To become a successful Full Stack Developer
-                    and create futuristic AI-powered applications
-                    with creative UI/UX designs.
+                    and build innovative AI-powered applications
+                    with modern UI/UX experiences.
                 </p>
             </div>
 
