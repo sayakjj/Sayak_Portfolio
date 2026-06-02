@@ -1,0 +1,297 @@
+/* about.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#070014;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= BACKGROUND ================= */
+
+.background{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    z-index:-2;
+    background:linear-gradient(135deg,#0b001a,#16002e,#22004a,#050010);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(10px);
+    animation:float 8s linear infinite;
+}
+
+.circle:nth-child(1){
+    width:300px;
+    height:300px;
+    background:rgba(255,0,140,0.2);
+    top:10%;
+    left:-5%;
+}
+
+.circle:nth-child(2){
+    width:250px;
+    height:250px;
+    background:rgba(0,140,255,0.2);
+    bottom:5%;
+    right:-5%;
+}
+
+.circle:nth-child(3){
+    width:200px;
+    height:200px;
+    background:rgba(132,0,255,0.15);
+    top:50%;
+    left:40%;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-25px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    padding:25px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#ff008c;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.4s;
+}
+
+nav ul li a:hover,
+.active{
+    color:#ff008c;
+}
+
+/* ================= TITLE ================= */
+
+.title{
+    text-align:center;
+    margin-top:50px;
+}
+
+.title h1{
+    font-size:60px;
+}
+
+.title h1 span{
+    color:#ff008c;
+}
+
+.title p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section{
+    width:100%;
+    padding:50px 10%;
+}
+
+.about-container{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+/* ================= BOX ================= */
+
+.about-box{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:35px;
+    transition:0.5s;
+    position:relative;
+    overflow:hidden;
+    animation:fadeUp 1s ease;
+}
+
+.about-box::before{
+    content:'';
+    position:absolute;
+    width:100%;
+    height:5px;
+    background:linear-gradient(90deg,#ff008c,#7b00ff);
+    top:0;
+    left:0;
+}
+
+.about-box:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 0 30px rgba(255,0,140,0.3);
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.about-box i{
+    font-size:40px;
+    color:#ff008c;
+    margin-bottom:20px;
+}
+
+.about-box h2{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.about-box p{
+    color:#d6d6d6;
+    line-height:1.8;
+    margin-bottom:10px;
+}
+
+.about-box ul{
+    list-style:none;
+}
+
+.about-box ul li{
+    margin-bottom:12px;
+    color:#ddd;
+}
+
+/* ================= SKILLS ================= */
+
+.skill{
+    margin-bottom:20px;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:8px;
+}
+
+.bar{
+    width:100%;
+    height:10px;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    border-radius:20px;
+    animation:fillBar 2s ease;
+}
+
+.html{
+    width:95%;
+    background:#ff008c;
+}
+
+.css{
+    width:90%;
+    background:#7b00ff;
+}
+
+.php{
+    width:80%;
+    background:#0099ff;
+}
+
+.js{
+    width:85%;
+    background:#00d9ff;
+}
+.My{
+    width:85%;
+    background:#00d9ff;
+}
+.Bootstrap{
+    width:85%;
+    background:#00d9ff;
+}
+
+@keyframes fillBar{
+    from{
+        width:0;
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    nav{
+        padding:20px 5%;
+    }
+
+    nav ul{
+        display:none;
+    }
+
+    .title h1{
+        font-size:42px;
+    }
+
+    .about-section{
+        padding:40px 5%;
+    }
+}
