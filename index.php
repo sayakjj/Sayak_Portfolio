@@ -1,5 +1,5 @@
 <?php
-// index.php
+$data = json_decode(file_get_contents("portfolio.json"), true);
 ?>
 
 <!DOCTYPE html>
@@ -7,15 +7,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sayak Portfolio</title>
+    <title><?= $data['personal_info']['name']; ?> | Portfolio</title>
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
 </head>
 
@@ -32,15 +29,18 @@
     <nav>
 
         <div class="logo">
-            SAYAK <span>NAYEK</span>
+            <?= strtoupper(explode(" ", $data['personal_info']['name'])[0]); ?>
+            <span><?= strtoupper(explode(" ", $data['personal_info']['name'])[1]); ?></span>
         </div>
 
         <ul>
-            
-            <li><a href="about.php">About</a></li>
-            <li><a href="#">Skills</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Contact</a></li>
+            <?php foreach($data['navigation'] as $nav): ?>
+                <li>
+                    <a href="<?= $nav['link']; ?>">
+                        <?= $nav['name']; ?>
+                    </a>
+                </li>
+            <?php endforeach; ?>
         </ul>
 
     </nav>
@@ -51,44 +51,48 @@
         <!-- Left Content -->
         <div class="content">
 
-            <h3>Welcome To My Portfolio</h3>
+            <h3><?= $data['personal_info']['welcome_message']; ?></h3>
 
-            <h1>Sayak Nayek</h1>
+            <h1><?= $data['personal_info']['name']; ?></h1>
 
             <div class="tag">
-                ✨ Full Stack Developer
+                ✨ <?= $data['personal_info']['title']; ?>
             </div>
 
             <p>
-                Transforming ideas into futuristic digital experiences with
-                stunning animations, immersive interfaces, and lightning-fast
-                responsive design. Blending creativity, modern web technologies,
-                AI innovation, and smart IoT solutions to build websites that
-                don’t just look beautiful — they feel alive.
+                <?= $data['about']['description']; ?>
             </p>
 
             <!-- Social Icons -->
             <div class="social">
 
-                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="<?= $data['social_links']['github']; ?>" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
 
-                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="<?= $data['social_links']['linkedin']; ?>" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
 
-                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="<?= $data['social_links']['instagram']; ?>" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
 
-                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="<?= $data['social_links']['facebook']; ?>" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
 
             </div>
 
             <!-- Buttons -->
             <div class="buttons">
 
-                <a href="#" class="btn btn-primary">
-                    Contact Me
+                <a href="<?= $data['buttons']['contact']['link']; ?>" class="btn btn-primary">
+                    <?= $data['buttons']['contact']['text']; ?>
                 </a>
 
-                <a href="#" class="btn btn-secondary">
-                    View Portfolio
+                <a href="<?= $data['buttons']['portfolio']['link']; ?>" class="btn btn-secondary">
+                    <?= $data['buttons']['portfolio']['text']; ?>
                 </a>
 
             </div>
@@ -98,12 +102,8 @@
         <!-- Right Image -->
         <div class="hero-image">
 
-           
-
-            <!-- Profile Image -->
-            <img src="port1.png" alt="Sayak Nayek">
-
-            
+            <img src="<?= $data['personal_info']['profile_image']; ?>"
+                 alt="<?= $data['personal_info']['name']; ?>">
 
         </div>
 

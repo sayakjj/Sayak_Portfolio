@@ -1,0 +1,78 @@
+{
+  "personal_info": {
+    "name": "Sayak Nayek",
+    "title": "Full Stack Developer",
+    "welcome_message": "Welcome To My Portfolio",
+    "profile_image": "port1.png"
+  },
+  "about": {
+    "description": "Transforming ideas into futuristic digital experiences with stunning animations, immersive interfaces, and lightning-fast responsive design. Blending creativity, modern web technologies, AI innovation, and smart IoT solutions to build websites that don’t just look beautiful — they feel alive."
+  },
+  "navigation": [
+    {
+      "name": "About",
+      "link": "about.php"
+    },
+    {
+      "name": "Skills",
+      "link": "#skills"
+    },
+    {
+      "name": "Projects",
+      "link": "#projects"
+    },
+    {
+      "name": "Contact",
+      "link": "#contact"
+    }
+  ],
+  "social_links": {
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "instagram": "https://instagram.com/yourusername",
+    "facebook": "https://facebook.com/yourusername"
+  },
+  "buttons": {
+    "contact": {
+      "text": "Contact Me",
+      "link": "#contact"
+    },
+    "portfolio": {
+      "text": "View Portfolio",
+      "link": "#portfolio"
+    }
+  },
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "PHP",
+    "Bootstrap",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "MySQL",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "title": "Flower Store Website",
+      "description": "Responsive e-commerce flower shop website with modern UI and animations."
+    },
+    {
+      "title": "CO2 Emission Monitoring System",
+      "description": "IoT-based dashboard for tracking and analyzing CO2 emissions."
+    },
+    {
+      "title": "Smart Security Car",
+      "description": "IoT-powered vehicle with tracking, fire detection, and security monitoring."
+    }
+  ],
+  "contact": {
+    "email": "your-email@example.com",
+    "phone": "+91 XXXXX XXXXX",
+    "location": "Tamluk, Purba Medinipur, West Bengal, India"
+  }
+}
